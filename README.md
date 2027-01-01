@@ -4,7 +4,7 @@
 
 ## Как зайти
 
-1. Скачайте лаунчер: **[RPG-Launcher-setup.exe](https://github.com/drabaviciusdovidas-ctrl/shards-of-shadows/releases/latest/download/RPG-Launcher-setup.exe)** и установите.
+1. Скачайте лаунчер: **[RPG-Launcher-setup.exe](https://github.com/drabaviciusdovidas-ctrl/shards-of-shadows/raw/main/download/RPG-Launcher-setup.exe)** и установите.
 2. Откройте лаунчер и войдите в аккаунт проекта (или зарегистрируйтесь).
 3. Нажмите «Играть» — лаунчер сам поставит игру, моды и зайдёт на сервер.
 
